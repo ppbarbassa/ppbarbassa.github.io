@@ -37,7 +37,7 @@
     h4 { font-size: 1.38rem; margin: 0 0 .4rem; }
     article { margin-bottom: 1.45rem; }
     article p { font-size: .95rem; margin: .2rem 0; }
-    article a { display: inline-block; margin-right: .7rem; }
+    article p:last-child a { display: inline-block; margin-right: .7rem; }
     @media (max-width: 42rem) {
       main { grid-template-columns: 1fr; gap: 1.7rem; padding-block: 2rem; }
       aside { display: flex; align-items: center; gap: 1.2rem; }
@@ -66,8 +66,8 @@
     <div>
       <section aria-labelledby="pedro-p-barbassa">
         <h1 id="pedro-p-barbassa">Pedro P. Barbassa</h1>
-        <p>I am a PhD student in Mathematics at the University of Campinas (UNICAMP), Brazil, under the supervision of Marcos Jardim and Alan Muniz. My research interests include algebraic geometry, holomorphic foliations, and algebraic cycles.</p>
-        <p>From February to August 2026, I visited the University of Bari Aldo Moro in Italy for a research stay through the PDSE program, under the supervision of Maurício Corrêa.</p>
+        <p>I am a PhD student in Mathematics at the University of Campinas (UNICAMP), Brazil, under the supervision of Marcos Jardim and <a target="_blank" rel="noopener noreferrer" href="https://sites.google.com/view/alannmuniz/home">Alan Muniz</a>. My research interests include algebraic geometry, holomorphic foliations, and algebraic cycles.</p>
+        <p>From February to August 2026, I visited the University of Bari Aldo Moro in Italy for a research stay through the PDSE program, under the supervision of <a target="_blank" rel="noopener noreferrer" href="https://sites.google.com/view/mauricio-correa-mat/">Maurício Corrêa</a>.</p>
       </section>
       <section aria-labelledby="research">
         <h2 id="research">Research</h2>
@@ -75,18 +75,18 @@
         <article>
           <h4>Distributions with Unstable Tangent Sheaf on ℙ³</h4>
           <p><em>Mediterranean Journal of Mathematics</em> <strong>23</strong>, article 120 (2026).</p>
-          <p><a href="https://doi.org/10.1007/s00009-026-03120-4">Journal</a> <a href="https://arxiv.org/abs/2602.20831">arXiv</a></p>
+          <p><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1007/s00009-026-03120-4">Journal</a> <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2602.20831">arXiv</a></p>
         </article>
         <h3 id="preprints">Preprints</h3>
         <article>
           <h4>Stacky geometry and logarithmic topology of transversely affine foliations</h4>
-          <p>With Gabriel Santos Barbosa and Maurício Corrêa (2026).</p>
-          <p><a href="https://arxiv.org/abs/2605.27669">arXiv</a></p>
+          <p>With <a target="_blank" rel="noopener noreferrer" href="https://www.escavador.com/sobre/224713424/gabriel-santos-barbosa">Gabriel Santos Barbosa</a> and <a target="_blank" rel="noopener noreferrer" href="https://sites.google.com/view/mauricio-correa-mat/">Maurício Corrêa</a> (2026).</p>
+          <p><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2605.27669">arXiv</a></p>
         </article>
         <article>
           <h4>Baum–Bott residues and rational equivalence</h4>
           <p>2026.</p>
-          <p><a href="https://arxiv.org/abs/2611.36300">arXiv</a></p>
+          <p><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2611.36300">arXiv</a></p>
         </article>
       </section>
     </div>
